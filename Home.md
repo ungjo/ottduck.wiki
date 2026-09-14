@@ -1,7 +1,5 @@
 # 
-<img width="150" height="150" alt="highlight-icon" src="https://github.com/user-attachments/assets/fa87692f-3e77-4590-8db7-c2f796c5c8e6" />
-
-🦆 OTT덕후 Wiki
+<img width="150" height="150" alt="highlight-icon" src="https://github.com/user-attachments/assets/fa87692f-3e77-4590-8db7-c2f796c5c8e6" />OTT덕후 Wiki
 
 영화에 대한 리뷰와 소통(게시판·댓글·실시간 채팅)을 중심으로,
 퀴즈·미니게임을 통해 포인트를 적립하고 활동 혜택으로 소비하는 리뷰 커뮤니티 서비스입니다.
